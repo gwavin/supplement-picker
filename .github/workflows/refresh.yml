@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
 
-      - name: Fetch from PCRS portal (validates: >300 rows, schema, unique codes)
+      - name: "Fetch from PCRS portal (validates: more than 300 rows, schema, unique codes)"
         run: python3 extract_pcrs.py
 
       - name: Rebuild index.html
